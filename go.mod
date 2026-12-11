@@ -1,6 +1,6 @@
 module github.com/alexhokl/ollama-think
 
-go 1.24.5
+go 1.27.5
 
 require github.com/ollama/ollama v0.9.6
 
